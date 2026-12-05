@@ -1,53 +1,86 @@
 {
   "games": [
     {
-      "id": "fps-shooter",
+      "id": "pyrrhic",
       "title": "Pyrrhic",
-      "shortDescription": "Shooter FPS with advanced movement tech and strong focus on player feel",
-      "role": "Gameplay Programmer + Systems Designer + UI Programmer",
-      "technologies": ["Unity", "C#", "Scriptable Objects", "Serialization"],
+      "genre": "FPS · Movement shooter",
+      "status": "In development",
+      "tagline": "A fast FPS built around advanced movement tech and strong player feel.",
+      "role": "Gameplay Programmer · Systems Designer · UI Programmer",
+      "technologies": [
+        "Unity",
+        "C#",
+        "ScriptableObjects",
+        "Serialization"
+      ],
       "cover": "/assets/games/pyrrhic/cover.png",
-      "gameplay": [
+      "videos": [
         "/assets/games/pyrrhic/gameplay-1.webm"
       ],
-      "technicalDescription": "In development, developed a custom character controller with advanced movement mechanics including wall-running, sliding, and double-jumping. Implemented a modular weapon system using Scriptable Objects for easy expansion. Designed and coded the UI for health, ammo, and crosshair feedback. Optimized serialization for saving player progress and settings.",
-      "links": {
-        "github": "https://github.com/amagnago"
-      }
+      "highlights": [
+        "Custom character controller with wall-running, sliding and double-jumping",
+        "Modular weapon system built on ScriptableObjects, so new weapons are data, not code",
+        "HUD for health, ammo and crosshair feedback",
+        "Serialized save data for player progress and settings"
+      ],
+      "links": {},
+      "coverStyle": "logo"
     },
     {
-      "id": "fps-magic-shooter",
+      "id": "metaspeed",
       "title": "Metaspeed",
-      "shortDescription": "A game about a mage that always tries to be faster than the speed of light",
+      "genre": "FPS · Magic speedrunner",
+      "status": "In development",
+      "tagline": "A mage who's always trying to outrun the speed of light.",
       "role": "Lead Programmer",
-      "technologies": ["Unity", "C#", "Physics3D", "Animation"],
+      "technologies": [
+        "Unity",
+        "C#",
+        "3D Physics",
+        "Animation"
+      ],
       "cover": "/assets/games/metaspeed/cover.png",
-      "gameplay": [
+      "videos": [
         "/assets/games/metaspeed/gameplay-1.webm",
         "/assets/games/metaspeed/gameplay-2.webm"
       ],
-      "technicalDescription": "In development, implemented core movement mechanics such as walking and sliding and all the spells have the use to give the player the ability to increase their speed and perform advanced maneuvers. The game features a unique blend of physics-based gameplay and fast-paced action, requiring players to master both movement and spellcasting to succeed.",
-      "links": {
-        "github": "https://github.com/amagnago"
-      }
+      "highlights": [
+        "Core movement: walking, sliding and momentum carried between moves",
+        "Every spell doubles as a movement tool for gaining speed and pulling off advanced maneuvers",
+        "Physics-driven gameplay tuned for fast-paced action, where movement and spellcasting must be mastered together"
+      ],
+      "links": {},
+      "coverStyle": "art"
     },
     {
-      "id": "3d-resource-manager",
+      "id": "bridging-resources",
       "title": "Bridging Resources",
-      "shortDescription": "A game about extracting and managing resources of a little island",
-      "role": "Solo Dev",
-      "technologies": ["Unity", "C#", "Physics3D", "Dialogue Systems"],
+      "genre": "Resource management · RTS-style",
+      "status": "Game jam · Released",
+      "tagline": "Extract, process and move materials between island stations connected by bridges.",
+      "role": "Developer",
+      "technologies": [
+        "Unity",
+        "C#",
+        "3D Physics",
+        "Dialogue system"
+      ],
       "cover": "/assets/games/bridging/cover.png",
-      "gameplay": [
+      "videos": [
         "/assets/games/bridging/gameplay-2.webm",
         "/assets/games/bridging/gameplay-3.webm",
         "/assets/games/bridging/gameplay-1.webm"
       ],
-      "technicalDescription": "Little game made in a Week for a local Game Jam, the theme was ''Bridges'', in it you have to manage - extract - process the different materials available to you on different stations connected by bridges, tutorial included for those who speak spanish.",
+      "highlights": [
+        "Made for a local game jam on the theme “Bridges” and published on itch.io",
+        "Resource extraction and processing chains spread across bridge-linked stations",
+        "Designed the gameplay systems and collaborated on art and UI implementation",
+        "In-game tutorial built on a dialogue system (Spanish)"
+      ],
       "links": {
-        "github": "https://github.com/amagnago",
-        "itch.io": "https://slome.itch.io/bridging-resources"
-      }
+        "itch": "https://slome.itch.io/bridging-resources"
+      },
+      "coverStyle": "logo"
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "_note": "Answers from my client feedback form. All three clients chose to make their feedback public. Project names are left out on purpose (some are private). Quotes are verbatim. Scores are 1-5; add a new entry and the averages update on their own.",
+  "questions": [
+    { "id": "quality", "label": "Overall quality of work" },
+    { "id": "result", "label": "Satisfaction with the result" },
+    { "id": "again", "label": "Would work together again" },
+    { "id": "clarity", "label": "Explains things without jargon" },
+    { "id": "reach", "label": "Easy to reach & quick to answer" },
+    { "id": "comfort", "label": "Comfortable asking for changes" },
+    { "id": "deadlines", "label": "Hits agreed deadlines" },
+    { "id": "updates", "label": "Keeps you updated" },
+    { "id": "fixes", "label": "Fixing problems & making changes" }
+  ],
+  "testimonials": [
+    {
+      "name": "Greg Sheffield",
+      "company": "Freelance client",
+      "relationship": "Unity gameplay",
+      "quote": "Your humor and ability to welcome newcomers",
+      "extra": "U da goat twin",
+      "scores": { "quality": 5, "result": 5, "again": 5, "clarity": 5, "reach": 5, "comfort": 5, "deadlines": 5, "updates": 5, "fixes": 5 }
+    },
+    {
+      "name": "DeViouS Creations",
+      "company": "Game studio",
+      "relationship": "Lead Developer · multiplayer shooter",
+      "quote": "Consistency and Easy Communication",
+      "extra": "",
+      "scores": { "quality": 5, "result": 5, "again": 5, "clarity": 4, "reach": 5, "comfort": 5, "deadlines": 5, "updates": 5, "fixes": 5 }
+    },
+    {
+      "name": "Nas Nakarus",
+      "company": "Studio BitDot",
+      "relationship": "Game Developer · client project",
+      "quote": "Spoken clearly, understanding and always sharing updates",
+      "extra": "",
+      "scores": { "quality": 5, "result": 5, "again": 5, "clarity": 5, "reach": 5, "comfort": 5, "deadlines": 4, "updates": 5, "fixes": 5 }
+    }
+  ]
+}

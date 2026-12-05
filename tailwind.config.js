@@ -1,43 +1,29 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,jsx,ts,tsx}",
-  ],
+  content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"],
   theme: {
     extend: {
       colors: {
-        primary: "#0d0a1a",
-        secondary: "#1e1a3d",
+        bg: "#0a0812",
+        surface: "#13101f",
+        "surface-2": "#1b1630",
+        line: "rgba(255,255,255,0.08)",
         accent: "#a855f7",
-        'accent-dark': "#7c3aed",
-        text: "#f3e8ff",
-        'text-muted': "#c084fc",
+        "accent-dark": "#7c3aed",
+        "accent-soft": "#d8b4fe",
+        ink: "#f4efff",
+        muted: "#a79fc0",
+        dim: "#6f6889",
       },
       fontFamily: {
-        sans: ['Roboto', 'sans-serif'],
-        mono: ['Fira Code', 'monospace'],
+        sans: ["Inter", "system-ui", "sans-serif"],
+        display: ["'Space Grotesk'", "Inter", "sans-serif"],
+        mono: ["'JetBrains Mono'", "ui-monospace", "monospace"],
       },
-      animation: {
-        'fade-in': 'fadeIn 0.5s ease-in',
-        'slide-up': 'slideUp 0.5s ease-out',
-        'float': 'float 3s ease-in-out infinite',
-      },
-      keyframes: {
-        fadeIn: {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        slideUp: {
-          '0%': { opacity: '0', transform: 'translateY(20px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
-        },
-        float: {
-          '0%, 100%': { transform: 'translateY(0px)' },
-          '50%': { transform: 'translateY(-10px)' },
-        },
+      maxWidth: {
+        site: "72rem",
       },
     },
   },
   plugins: [],
-}
+};

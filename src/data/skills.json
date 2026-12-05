@@ -1,37 +1,29 @@
 {
-  "categories": [
+  "groups": [
     {
-      "id": "game-dev",
-      "title": "Game Development",
-      "skills": [
-        { "name": "Unity", "level": 95, "icon": "⚙️" },
-        { "name": "C#", "level": 98, "icon": "💻" },
-        { "name": "Gameplay Systems", "level": 92, "icon": "🎮" },
-        { "name": "Game Architecture", "level": 90, "icon": "🏗️" },
-        { "name": "Physics & Collision", "level": 88, "icon": "⚡" },
-        { "name": "AI & Pathfinding", "level": 85, "icon": "🤖" }
+      "title": "Engine & languages",
+      "items": ["Unity", "C#", "C++", "Python", "SQL"]
+    },
+    {
+      "title": "Gameplay systems",
+      "items": [
+        "Character controllers",
+        "Combat & weapons",
+        "Multiplayer / networking",
+        "UI programming",
+        "Save systems",
+        "Audio timing & sync",
+        "Procedural animation",
+        "AI & pathfinding"
       ]
     },
     {
-      "id": "programming",
-      "title": "Programming",
-      "skills": [
-        { "name": "OOP", "level": 95, "icon": "📦" },
-        { "name": "Design Patterns", "level": 92, "icon": "🔄" },
-        { "name": "Algorithms", "level": 88, "icon": "📐" },
-        { "name": "Data Structures", "level": 90, "icon": "🗂️" },
-        { "name": "Debugging", "level": 93, "icon": "🔍" },
-        { "name": "Code Optimization", "level": 97, "icon": "⚡" }
-      ]
+      "title": "Architecture",
+      "items": ["OOP", "Design patterns", "ScriptableObject data", "Modular systems", "Optimization", "Debugging"]
     },
     {
-      "id": "tools",
-      "title": "Tools",
-      "skills": [
-        { "name": "Git & Github", "level": 90, "icon": "🌳" },
-        { "name": "Blender 3D", "level": 78, "icon": "🎨" },
-        { "name": "Visual Studio", "level": 95, "icon": "💾" }
-      ]
+      "title": "Art & tools",
+      "items": ["Blender", "Rigging & animation", "Texturing", "Git / GitHub", "Visual Studio"]
     }
   ]
 }

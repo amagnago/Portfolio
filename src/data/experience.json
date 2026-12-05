@@ -1,0 +1,76 @@
+{
+  "experience": [
+    {
+      "role": "Lead Developer",
+      "company": "DeViouS Creations",
+      "period": "Apr 2025 – Present",
+      "type": "Remote",
+      "summary": "Leading technical development of a multiplayer shooter in Unity.",
+      "points": [
+        "Gameplay systems, modular architecture, dynamic UI and real-time networking logic",
+        "Coordinate tasks, define roadmaps and build internal tools for the team"
+      ]
+    },
+    {
+      "role": "Game Developer",
+      "company": "Freelance · EwokAway",
+      "period": "Jan 2026 – Present",
+      "type": "Remote",
+      "summary": "Hybrid platformer / turn-based combat / RPG in Unity.",
+      "points": [
+        "Combat systems that blend turn-based strategy with real-time platforming",
+        "Modular architecture for seamless transitions between gameplay modes"
+      ]
+    },
+    {
+      "role": "Game Developer",
+      "company": "Freelance · Greg Sheffield",
+      "period": "Dec 2025 – Present",
+      "type": "Remote",
+      "summary": "2D rhythm game in Unity.",
+      "points": [
+        "Synchronization architecture for precise audio-visual timing",
+        "Timing systems that stay stable across different hardware; beat detection"
+      ]
+    },
+    {
+      "role": "Game Developer",
+      "company": "Freelance · ATF Simulator",
+      "period": "Sep 2025",
+      "type": "Remote",
+      "summary": "Gameplay improvements for a Unity simulator.",
+      "points": [
+        "Extended the camera movement system",
+        "Procedural walking animation for character locomotion"
+      ]
+    },
+    {
+      "role": "3D Generalist",
+      "company": "Ratmunch Studios",
+      "period": "Mar 2024 – Dec 2024",
+      "type": "Remote",
+      "summary": "Modeling, rigging, animation and texturing for game characters and props.",
+      "points": []
+    },
+    {
+      "role": "Software Tester",
+      "company": "Pansimula",
+      "period": "Aug 2024 – Oct 2024",
+      "type": "Remote",
+      "summary": "Tested software across network and hardware setups and wrote detailed bug reports.",
+      "points": []
+    }
+  ],
+  "education": [
+    {
+      "title": "Higher Technician in Software Development",
+      "place": "Santa Fe, Argentina",
+      "detail": "C++ and SQL applications, agile projects, games and interactive apps."
+    },
+    {
+      "title": "Big Data & Full Stack Python",
+      "place": "Codo a Codo · 2022",
+      "detail": "Python with Flask/Django, SQL and NoSQL databases, data analysis."
+    }
+  ]
+}

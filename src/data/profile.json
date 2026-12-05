@@ -1,0 +1,32 @@
+{
+  "fullName": "Agustin Magnago",
+  "handle": "Slome",
+  "role": "Gameplay Programmer",
+  "stack": "Unity · C#",
+  "location": "Argentina · Remote",
+  "available": true,
+  "availability": "Open to freelance and full-time roles",
+  "tagline": "I build the systems that make games feel good to play: movement, combat, weapons and the UI that ties them together.",
+  "email": "amagnago18@gmail.com",
+  "cvUrl": "/assets/cv/CV.pdf",
+  "photo": "/assets/profile.png",
+  "heroVideo": "/assets/games/pyrrhic/gameplay-1.webm",
+  "bio": [
+    "I'm a Unity / C# gameplay programmer from Argentina. I like the part of game development where code turns into feel: character controllers, combat, weapon systems, timing and the feedback that makes an action land.",
+    "Right now I'm Lead Developer on a multiplayer shooter at DeViouS Creations, and I take freelance gameplay work for indie teams, from rhythm games to turn-based RPG hybrids.",
+    "Before programming full-time I worked as a 3D generalist, modeling, rigging and animating characters for games, so I'm comfortable moving between code and the art pipeline."
+  ],
+  "stats": [
+    { "value": "2024", "label": "Making games professionally since" },
+    { "value": "5", "label": "Studios & clients worked with" },
+    { "value": "3", "label": "Personal games in the works" }
+  ],
+  "languages": ["Spanish (native)", "English (proficient)"],
+  "socials": [
+    { "id": "github", "label": "GitHub", "url": "https://github.com/amagnago" },
+    { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/agustin-magnago-121044367/" },
+    { "id": "itch", "label": "itch.io", "url": "https://slome.itch.io" },
+    { "id": "twitter", "label": "X / Twitter", "url": "https://twitter.com/slomedev" },
+    { "id": "discord", "label": "Discord", "url": "https://discord.com/users/360468274376605696" }
+  ]
+}
