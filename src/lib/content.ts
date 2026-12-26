@@ -23,7 +23,13 @@ export interface Game {
   cover: string;
   /** "art": full key art, shown cropped. "logo": transparent logo, shown over gameplay. */
   coverStyle: "art" | "logo";
+  /** "contain" shows art that isn't 16:9 whole, over a blurred copy of itself. */
+  coverFit?: "contain";
   videos: string[];
+  /** Stills: shown on hover when there are no videos, and in the details window. */
+  screenshots?: string[];
+  /** Heading above the highlights. Defaults to "What I built". */
+  highlightsTitle?: string;
   highlights: string[];
   links: { github?: string; itch?: string; steam?: string; trailer?: string };
 }

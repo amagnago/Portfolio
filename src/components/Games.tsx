@@ -64,12 +64,35 @@ const GameRow = ({ game, index, onOpen }: { game: Game; index: number; onOpen: (
         >
           {game.coverStyle === "art" ? (
             <>
-              <img src={asset(game.cover)} alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+              {game.coverFit === "contain" && (
+                <img
+                  src={asset(game.cover)}
+                  alt=""
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full scale-110 object-cover opacity-60 blur-xl"
+                />
+              )}
+              <img
+                src={asset(game.cover)}
+                alt=""
+                loading="lazy"
+                className={`absolute inset-0 h-full w-full ${
+                  game.coverFit === "contain" ? "object-contain" : "object-cover object-top"
+                }`}
+              />
               {game.videos[0] && (
                 <InViewVideo
                   src={game.videos[0]}
                   poster={game.cover}
                   className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-500 group-hover:opacity-100 [@media(hover:none)]:opacity-100"
+                />
+              )}
+              {!game.videos[0] && game.screenshots?.[0] && (
+                <img
+                  src={asset(game.screenshots[0])}
+                  alt=""
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-500 group-hover:opacity-100"
                 />
               )}
             </>
@@ -91,9 +114,11 @@ const GameRow = ({ game, index, onOpen }: { game: Game; index: number; onOpen: (
               className="absolute right-4 top-4 h-16 w-auto max-w-[35%] object-contain drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)] md:h-24"
             />
           )}
-          <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1.5 text-xs font-medium text-white backdrop-blur">
-            <PlayIcon width={12} height={12} /> {game.videos.length} gameplay clip{game.videos.length === 1 ? "" : "s"}
-          </span>
+          {game.videos.length > 0 && (
+            <span className="absolute bottom-4 left-4 inline-flex items-center gap-2 rounded-full bg-black/60 px-3 py-1.5 text-xs font-medium text-white backdrop-blur">
+              <PlayIcon width={12} height={12} /> {game.videos.length} gameplay clip{game.videos.length === 1 ? "" : "s"}
+            </span>
+          )}
           <span className="absolute inset-0 rounded-2xl ring-1 ring-inset ring-transparent transition group-hover:ring-accent/50" />
         </button>
 
@@ -125,7 +150,7 @@ const GameRow = ({ game, index, onOpen }: { game: Game; index: number; onOpen: (
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
             <button onClick={onOpen} className="btn-ghost">
-              Details & gameplay <ArrowIcon width={16} height={16} />
+              {game.videos.length > 0 ? "Details & gameplay" : "Details"} <ArrowIcon width={16} height={16} />
             </button>
             {game.links.itch && (
               <a href={game.links.itch} target="_blank" rel="noopener noreferrer" className="btn-primary">
@@ -140,7 +165,13 @@ const GameRow = ({ game, index, onOpen }: { game: Game; index: number; onOpen: (
 };
 
 const GameModal = ({ game, onClose }: { game: Game; onClose: () => void }) => {
-  const [clip, setClip] = useState(0);
+  const media = [
+    ...game.videos.map((src, i) => ({ src, video: true, label: `Clip ${i + 1}` })),
+    ...(game.screenshots ?? []).map((src, i) => ({ src, video: false, label: `Screenshot ${i + 1}` })),
+  ];
+  if (media.length === 0) media.push({ src: game.cover, video: false, label: "Cover" });
+  const [current, setCurrent] = useState(0);
+  const shown = media[current];
   const closeRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
@@ -191,29 +222,33 @@ const GameModal = ({ game, onClose }: { game: Game; onClose: () => void }) => {
 
         {/* Player */}
         <div className="bg-black">
-          <video
-            key={game.videos[clip]}
-            src={asset(game.videos[clip])}
-            poster={game.coverStyle === "art" ? asset(game.cover) : undefined}
-            className="aspect-video w-full"
-            autoPlay
-            muted
-            loop
-            playsInline
-            controls
-          />
+          {shown.video ? (
+            <video
+              key={shown.src}
+              src={asset(shown.src)}
+              poster={game.coverStyle === "art" ? asset(game.cover) : undefined}
+              className="aspect-video w-full"
+              autoPlay
+              muted
+              loop
+              playsInline
+              controls
+            />
+          ) : (
+            <img src={asset(shown.src)} alt={`${game.title}: ${shown.label}`} className="aspect-video w-full object-contain" />
+          )}
         </div>
-        {game.videos.length > 1 && (
+        {media.length > 1 && (
           <div className="flex gap-2 overflow-x-auto border-b border-line p-3">
-            {game.videos.map((v, i) => (
+            {media.map((m, i) => (
               <button
-                key={v}
-                onClick={() => setClip(i)}
+                key={m.src}
+                onClick={() => setCurrent(i)}
                 className={`flex-none rounded-md px-3 py-1.5 font-mono text-xs transition-colors ${
-                  i === clip ? "bg-accent text-white" : "bg-white/5 text-muted hover:text-ink"
+                  i === current ? "bg-accent text-white" : "bg-white/5 text-muted hover:text-ink"
                 }`}
               >
-                Clip {i + 1}
+                {m.label}
               </button>
             ))}
           </div>
@@ -227,7 +262,9 @@ const GameModal = ({ game, onClose }: { game: Game; onClose: () => void }) => {
             </h3>
             <p className="mt-3 text-muted">{game.tagline}</p>
 
-            <h4 className="mt-8 font-mono text-xs uppercase tracking-widest text-dim">What I built</h4>
+            <h4 className="mt-8 font-mono text-xs uppercase tracking-widest text-dim">
+              {game.highlightsTitle ?? "What I built"}
+            </h4>
             <ul className="mt-3 space-y-3 text-sm leading-relaxed text-ink/90">
               {game.highlights.map((h) => (
                 <li key={h} className="flex gap-3">
@@ -288,7 +325,7 @@ const Games = () => {
           index="01"
           label="Games"
           title="Things I'm building"
-          intro="Personal projects where I own the gameplay code end to end. Hover a game to watch it in motion, or open it for clips and a breakdown of what I built."
+          intro="Games I've programmed, from ongoing projects to game jams. Hover one to see it in action, or open it for a closer look."
         />
         <div className="space-y-20 md:space-y-28">
           {games.map((g, i) => (

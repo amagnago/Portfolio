@@ -13,7 +13,7 @@
         "ScriptableObjects",
         "Serialization"
       ],
-      "cover": "/assets/games/pyrrhic/cover.png",
+      "cover": "/assets/games/pyrrhic/key-art.webp",
       "videos": [
         "/assets/games/pyrrhic/gameplay-1.webm"
       ],
@@ -24,7 +24,7 @@
         "Serialized save data for player progress and settings"
       ],
       "links": {},
-      "coverStyle": "logo"
+      "coverStyle": "art"
     },
     {
       "id": "metaspeed",
@@ -51,6 +51,40 @@
       ],
       "links": {},
       "coverStyle": "art"
+    },
+    {
+      "id": "night-time-deliveries",
+      "title": "Night-Time Deliveries",
+      "genre": "Cozy puzzle · Exploration",
+      "status": "Game jam · Released",
+      "tagline": "Help Holly deliver last-minute Christmas gifts through exploration and puzzles.",
+      "role": "Programmer",
+      "technologies": [
+        "Unity",
+        "C#",
+        "WebGL"
+      ],
+      "cover": "https://img.itch.zone/aW1nLzM0MzQ0NjkzLnBuZw==/original/UaZNEr.png",
+      "coverStyle": "art",
+      "videos": [
+        "/assets/games/night-time-deliveries/gameplay-1.webm",
+        "/assets/games/night-time-deliveries/gameplay-2.webm",
+        "/assets/games/night-time-deliveries/gameplay-3.webm"
+      ],
+      "screenshots": [
+        "https://img.itch.zone/aW1hZ2UvNTY4MjgyMy8zNDM3Mzc3NC5wbmc=/original/9qTGRa.png"
+      ],
+      "highlightsTitle": "About the project",
+      "highlights": [
+        "Programmed in Unity together with effanbyte, in a team with dedicated design, art and music",
+        "Made in 1–2 days for Cozy Winter Jam 2026, on the themes “Cozy Winter” and “Light up the dark”",
+        "Exploration, puzzles, talking characters and a lantern you switch on and off",
+        "Released on itch.io and playable in the browser"
+      ],
+      "links": {
+        "itch": "https://nezhahah.itch.io/night-time-deliveries"
+      },
+      "coverFit": "contain"
     },
     {
       "id": "bridging-resources",
